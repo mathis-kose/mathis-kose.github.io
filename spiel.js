@@ -8,8 +8,8 @@
             rain:  { n: 'Regenfänger', c: 25, cap: 6, d: 'Sammelt 0,5 Wasser pro Sekunde und gibt es an angrenzende Rohre ab.' },
             tank:  { n: 'Tank', c: 20, cap: 100, d: 'Speichert 100 Wasser. Bei niedrigem Füllstand ist der Druck gering, dann hilft eine Pumpe.' },
             pump:  { n: 'Pumpe', c: 15, cap: 0, d: 'Schiebt Wasser in Pfeilrichtung, auch bei wenig Druck. Antippen dreht sie.' },
-            valve: { n: 'Sensor-Ventil', c: 20, cap: 4, d: 'Öffnet nur, wenn eine Pflanze im Umkreis von 2 Feldern trockener ist als die Schwelle (25, 40 oder 60 %). Antippen stellt die Schwelle ein.' },
-            drip:  { n: 'Tropfer', c: 5, cap: 2, d: 'Gibt Wasser an angrenzende Pflanzen ab.' },
+            valve: { n: 'Sensor-Ventil', c: 20, cap: 4, d: 'Öffnet, wenn eine Pflanze im Umkreis von 2 Feldern trockener ist als die Schwelle (25, 40 oder 60 %), und schließt, sobald eine davon über 75 % liegt. Am besten ein Ventil pro Pflanzengruppe. Antippen stellt die Schwelle ein.' },
+            drip:  { n: 'Tropfer', c: 5, cap: 2, d: 'Gibt Wasser an angrenzende Pflanzen ab, immer zuerst an die trockenste.' },
             fern:  { n: 'Farn', c: 10, cap: 10, d: 'Durstig und robust: wächst ab 40 % Feuchte. Ernte etwa alle 20 s, 6 Münzen.' },
             orch:  { n: 'Orchidee', c: 40, cap: 10, d: 'Wächst bei 25 bis 85 % Feuchte, darüber fault sie. Ernte etwa alle 50 s, 25 Münzen. Ohne Sensor-Ventil schwer.' }
         };
@@ -62,12 +62,15 @@
             /* Sensor-Ventile */
             for (y = 0; y < ROWS; y++) for (x = 0; x < COLS; x++) {
                 c = grid[y][x]; if (!c || c.t !== 'valve') continue;
-                var open = false;
-                for (var dy = -2; dy <= 2 && !open; dy++) for (var dx = -2; dx <= 2; dx++) {
+                var dryAny = false, wetAny = false;
+                for (var dy = -2; dy <= 2; dy++) for (var dx = -2; dx <= 2; dx++) {
                     var p = at(x + dx, y + dy);
-                    if (p && PLANTS[p.t] && p.w / T[p.t].cap < THR[c.thr]) { open = true; break; }
+                    if (!p || !PLANTS[p.t]) continue;
+                    var pr = p.w / T[p.t].cap;
+                    if (pr < THR[c.thr]) dryAny = true;
+                    if (pr > 0.75) wetAny = true;
                 }
-                c.open = open;
+                c.open = dryAny && !wetAny;
             }
             /* Regen */
             for (y = 0; y < ROWS; y++) for (x = 0; x < COLS; x++) {
@@ -105,12 +108,17 @@
             for (y = 0; y < ROWS; y++) for (x = 0; x < COLS; x++) {
                 c = grid[y][x]; if (!c || c.t !== 'drip') continue;
                 c.run = 0;
+                var best = null, bestR = 2;
                 for (d = 0; d < 4; d++) {
                     n = at(x + DIRS[d][0], y + DIRS[d][1]);
-                    if (n && PLANTS[n.t] && c.w > 0.001) {
-                        var m = Math.min(c.w, 0.1, T[n.t].cap - n.w);
-                        if (m > 0) { c.w -= m; n.w += m; c.run = 1; }
+                    if (n && PLANTS[n.t] && n.w < T[n.t].cap) {
+                        var rr2 = n.w / T[n.t].cap;
+                        if (rr2 < bestR) { bestR = rr2; best = n; }
                     }
+                }
+                if (best && c.w > 0.001) {
+                    var m = Math.min(c.w, 0.1, T[best.t].cap - best.w);
+                    if (m > 0) { c.w -= m; best.w += m; c.run = 1; }
                 }
             }
             /* Pflanzen */

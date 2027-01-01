@@ -45,6 +45,11 @@
     #joyknob{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(47,201,181,.85);border:2px solid rgba(255,255,255,.8);box-shadow:0 2px 8px rgba(0,0,0,.2)}
     #act{position:absolute;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);min-width:96px;max-width:150px;min-height:96px;padding:10px;border-radius:50%;display:none;align-items:center;justify-content:center;text-align:center;font:600 .8rem/1.2 "Poppins",system-ui,sans-serif;color:#fff;background:#1a9c8c;border:3px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.25);touch-action:none;z-index:3;-webkit-tap-highlight-color:transparent}
     #act.show{display:flex}
+    #act,#act2{white-space:pre-line}
+    #act2{position:absolute;right:22px;bottom:calc(env(safe-area-inset-bottom) + 212px);min-width:78px;max-width:120px;min-height:78px;padding:8px;border-radius:50%;display:none;align-items:center;justify-content:center;text-align:center;font:600 .7rem/1.2 "Poppins",system-ui,sans-serif;color:#fff;background:#3b5f7a;border:3px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.25);touch-action:none;z-index:3;-webkit-tap-highlight-color:transparent}
+    #act2.show{display:flex}
+    #act2:active{transform:scale(.94)}
+    .bar.t i{background:var(--teal)}
     #act:active{transform:scale(.94)}
     .foot{font-size:.66rem;color:var(--muted);pointer-events:auto}
     .foot a{color:var(--muted);margin:0 6px}
@@ -62,12 +67,13 @@
     </div>
     <div id="joyzone"><div id="joybase"><div id="joyknob"></div></div></div>
     <div id="act" role="button" aria-label="Aktion"></div>
+    <div id="act2" role="button" aria-label="Zweite Aktion"></div>
     <div class="bottom">
         <div id="toast" role="status" aria-live="polite"></div>
         <div id="hint"></div>
-        <div class="foot">Prototyp, Runde 1b (c) <a href="#" id="reset">Neu starten</a><a href="spiel.html">2D-Version</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+        <div class="foot">Prototyp, Runde 2 <a href="#" id="reset">Neu starten</a><a href="spiel.html">2D-Version</a><a href="https://poly.pizza/m/0gEtIcRV4do" rel="noopener">Orchidee: Poly by Google, CC BY 3.0</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
     </div>
-    <script src="spiel3d.js?v=20270101c"></script>
+    <script src="spiel3d.js?v=20270101d"></script>
 </body>
 
 </html>

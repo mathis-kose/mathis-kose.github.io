@@ -38,17 +38,14 @@
     #toast{background:#141414;color:#fff;border-radius:999px;padding:7px 16px;font-size:.8rem;opacity:0;transition:opacity .25s;max-width:92%;text-align:center}
     #toast.on{opacity:1}
     #hint{font-size:.76rem;line-height:1.35;text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:7px 12px;max-width:560px}
- #joyzone{position:absolute;left:0;bottom:calc(env(safe-area-inset-bottom) + 46px);width:58%;height:50%;touch-action:none;z-index:2}
-    #joybase{position:absolute;left:72px;bottom:150px;width:112px;height:112px;margin:-56px 0 0 -56px;border-radius:50%;background:rgba(255,253,248,.35);border:2px solid rgba(20,20,20,.22);pointer-events:none;transition:opacity .15s;opacity:.7}
-    #joybase.on{opacity:1;bottom:auto;background:rgba(255,253,248,.55)}
-    #joybase:not(.on){top:auto}
-    #joyknob{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(47,201,181,.85);border:2px solid rgba(255,255,255,.8);box-shadow:0 2px 8px rgba(0,0,0,.2)}
     #act{position:absolute;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);min-width:96px;max-width:150px;min-height:96px;padding:10px;border-radius:50%;display:none;align-items:center;justify-content:center;text-align:center;font:600 .8rem/1.2 "Poppins",system-ui,sans-serif;color:#fff;background:#1a9c8c;border:3px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.25);touch-action:none;z-index:3;-webkit-tap-highlight-color:transparent}
     #act.show{display:flex}
     #act,#act2{white-space:pre-line}
     #act2{position:absolute;right:22px;bottom:calc(env(safe-area-inset-bottom) + 212px);min-width:78px;max-width:120px;min-height:78px;padding:8px;border-radius:50%;display:none;align-items:center;justify-content:center;text-align:center;font:600 .7rem/1.2 "Poppins",system-ui,sans-serif;color:#fff;background:#3b5f7a;border:3px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.25);touch-action:none;z-index:3;-webkit-tap-highlight-color:transparent}
     #act2.show{display:flex}
     #act2:active{transform:scale(.94)}
+    #shoplink{position:absolute;right:124px;bottom:calc(env(safe-area-inset-bottom) + 126px);display:none;align-items:center;padding:10px 16px;border-radius:999px;font:600 .78rem/1.2 "Poppins",system-ui,sans-serif;color:#fff;background:#3b5f7a;border:3px solid rgba(255,255,255,.85);box-shadow:0 4px 14px rgba(0,0,0,.25);text-decoration:none;z-index:3;-webkit-tap-highlight-color:transparent}
+    #shoplink.show{display:flex}
     .bar.t i{background:var(--teal)}
     #act:active{transform:scale(.94)}
     .foot{font-size:.66rem;color:var(--muted);pointer-events:auto}
@@ -57,7 +54,7 @@
 </head>
 
 <body>
-    <canvas id="c" aria-label="Spielwelt: Pflanzenhandel in der Zukunftsstadt. Joystick zum Laufen, Aktionsknopf zum Handeln."></canvas>
+    <canvas id="c" aria-label="Spielwelt: Pflanzenhandel in der Zukunftsstadt. Unsichtbarer Joystick zum Laufen (irgendwo tippen und ziehen), Aktionsknopf zum Handeln."></canvas>
     <div id="labels"></div>
     <div class="hud">
         <a href="index.html">&larr; MK-Projects</a>
@@ -65,15 +62,15 @@
         <span class="pill"><small>Hände</small><span id="hands">leer</span></span>
         <span class="pill" title="Münzen"><span id="coins">0</span> Mz.</span>
     </div>
-    <div id="joyzone"><div id="joybase"><div id="joyknob"></div></div></div>
     <div id="act" role="button" aria-label="Aktion"></div>
     <div id="act2" role="button" aria-label="Zweite Aktion"></div>
+    <a id="shoplink" href="orchideen.html" target="_blank" rel="noopener">Im Shop ansehen</a>
     <div class="bottom">
         <div id="toast" role="status" aria-live="polite"></div>
         <div id="hint"></div>
-        <div class="foot">Prototyp, Runde 2 <a href="#" id="reset">Neu starten</a><a href="spiel.html">2D-Version</a><a href="https://poly.pizza/m/0gEtIcRV4do" rel="noopener">Orchidee: Poly by Google, CC BY 3.0</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+        <div class="foot">Prototyp, Runde 2b <a href="#" id="reset">Neu starten</a><a href="spiel.html">2D-Version</a><a href="https://poly.pizza/m/0gEtIcRV4do" rel="noopener">Orchidee: Poly by Google, CC BY 3.0</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
     </div>
-    <script src="spiel3d.js?v=20270101d"></script>
+    <script src="spiel3d.js?v=20270101e"></script>
 </body>
 
 </html>

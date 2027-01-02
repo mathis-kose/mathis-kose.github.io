@@ -1,0 +1,806 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1494,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 948,
+      "bufferView": 0,
+      "byteOffset": 2988
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2280,
+      "bufferView": 0,
+      "byteOffset": 4884
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 324,
+      "bufferView": 0,
+      "byteOffset": 9444
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2112,
+      "bufferView": 0,
+      "byteOffset": 10092
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1128,
+      "bufferView": 0,
+      "byteOffset": 14316
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 156,
+      "bufferView": 0,
+      "byteOffset": 16572
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 876,
+      "max": [
+        15017,
+        20798,
+        32767
+      ],
+      "min": [
+        -15017,
+        -20798,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 876,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 876,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 532,
+      "max": [
+        32767,
+        11985,
+        25375
+      ],
+      "min": [
+        -32767,
+        -11985,
+        -25375
+      ],
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 532,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 532,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1304,
+      "max": [
+        15777,
+        18486,
+        32767
+      ],
+      "min": [
+        -15777,
+        -18486,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1304,
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 1304,
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 162,
+      "max": [
+        32767,
+        20546,
+        11301
+      ],
+      "min": [
+        -32767,
+        -20546,
+        -11301
+      ],
+      "normalized": true,
+      "bufferView": 4,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 162,
+      "normalized": true,
+      "bufferView": 4,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 162,
+      "normalized": true,
+      "bufferView": 4,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1208,
+      "max": [
+        13349,
+        18486,
+        32767
+      ],
+      "min": [
+        -13349,
+        -18486,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 5,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1208,
+      "normalized": true,
+      "bufferView": 5,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 1208,
+      "normalized": true,
+      "bufferView": 5,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 532,
+      "max": [
+        32767,
+        11985,
+        25375
+      ],
+      "min": [
+        -32767,
+        -11985,
+        -25375
+      ],
+      "normalized": true,
+      "bufferView": 6,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 640,
+      "max": [
+        8193,
+        820,
+        32767
+      ],
+      "min": [
+        -8193,
+        -820,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 7,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 640,
+      "normalized": true,
+      "bufferView": 7,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 640,
+      "normalized": true,
+      "bufferView": 7,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 88,
+      "max": [
+        32767,
+        4916,
+        32767
+      ],
+      "min": [
+        -32767,
+        -4916,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 8,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 88,
+      "normalized": true,
+      "bufferView": 8,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 88,
+      "normalized": true,
+      "bufferView": 8,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 16884,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16884,
+      "byteLength": 17520,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 34404,
+      "byteLength": 10640,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 45044,
+      "byteLength": 26080,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 71124,
+      "byteLength": 3240,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 74364,
+      "byteLength": 24160,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 98524,
+      "byteLength": 4256,
+      "byteStride": 8,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 102780,
+      "byteLength": 12800,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 115580,
+      "byteLength": 1760,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9728,
+      "minFilter": 9984,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "colormap",
+      "mimeType": "image/webp",
+      "uri": "Textures/colormap.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "train.bin",
+      "byteLength": 117340
+    }
+  ],
+  "materials": [
+    {
+      "name": "colormap",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0,
+          "extensions": {
+            "KHR_texture_transform": {
+              "texCoord": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "train-electric-city-a",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "TEXCOORD_0": 9
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    },
+    {
+      "name": "wheels-front",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 10,
+            "NORMAL": 11,
+            "TEXCOORD_0": 12
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "train-electric-city-b",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 2
+        }
+      ]
+    },
+    {
+      "name": "collector",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 16,
+            "NORMAL": 17,
+            "TEXCOORD_0": 18
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 3
+        }
+      ]
+    },
+    {
+      "name": "wheels-back",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 10,
+            "NORMAL": 11,
+            "TEXCOORD_0": 12
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "train-electric-city-c",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 19,
+            "NORMAL": 20,
+            "TEXCOORD_0": 21
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 4
+        }
+      ]
+    },
+    {
+      "name": "wheels-back",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 22,
+            "NORMAL": 11,
+            "TEXCOORD_0": 12
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "railroad-straight",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 23,
+            "NORMAL": 24,
+            "TEXCOORD_0": 25
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 5
+        }
+      ]
+    },
+    {
+      "name": "track-single",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 26,
+            "NORMAL": 27,
+            "TEXCOORD_0": 28
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 6
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "train-electric-city-a",
+      "children": [
+        1,
+        2,
+        17
+      ]
+    },
+    {
+      "name": "wheels-front",
+      "translation": [
+        1.1920915744099025e-7,
+        0.1797496824543381,
+        0.45
+      ],
+      "scale": [
+        0.4914998412132263,
+        0.4914998412132263,
+        0.4914998412132263
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "wheels-back",
+      "translation": [
+        1.1920915888482225e-7,
+        0.1797496824543381,
+        -0.45
+      ],
+      "scale": [
+        0.4914998412132263,
+        0.4914998412132263,
+        0.4914998412132263
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "train-electric-city-a",
+      "children": [
+        0
+      ]
+    },
+    {
+      "name": "train-electric-city-b",
+      "children": [
+        5,
+        6,
+        7,
+        18
+      ]
+    },
+    {
+      "name": "collector",
+      "translation": [
+        3.32079233e-14,
+        1.8656409543394947,
+        0.1305456239238758
+      ],
+      "scale": [
+        0.5638303756713867,
+        0.5638303756713867,
+        0.5638303756713867
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "wheels-back",
+      "translation": [
+        1.1920887372981225e-7,
+        0.1797496824543381,
+        -0.6
+      ],
+      "scale": [
+        0.4914998412132263,
+        0.4914998412132263,
+        0.4914998412132263
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "wheels-front",
+      "translation": [
+        1.1920887228598125e-7,
+        0.1797496824543381,
+        0.6
+      ],
+      "scale": [
+        0.4914998412132263,
+        0.4914998412132263,
+        0.4914998412132263
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "train-electric-city-b",
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "train-electric-city-c",
+      "children": [
+        10,
+        11,
+        19
+      ]
+    },
+    {
+      "name": "wheels-back",
+      "translation": [
+        1.1920887372981225e-7,
+        0.1797496824543381,
+        -0.6
+      ],
+      "scale": [
+        0.4914998412132263,
+        0.4914998412132263,
+        0.4914998412132263
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "wheels-front",
+      "translation": [
+        1.1920887228598125e-7,
+        0.1797496824543381,
+        0.6
+      ],
+      "scale": [
+        0.4914998412132263,
+        0.4914998412132263,
+        0.4914998412132263
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "train-electric-city-c",
+      "children": [
+        9
+      ]
+    },
+    {
+      "name": "railroad-straight",
+      "translation": [
+        0,
+        -0.949999988079071,
+        2
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ],
+      "mesh": 7
+    },
+    {
+      "name": "railroad-straight",
+      "children": [
+        13
+      ]
+    },
+    {
+      "name": "track-single",
+      "translation": [
+        0,
+        0.07500000298023224,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "mesh": 8
+    },
+    {
+      "name": "track-single",
+      "children": [
+        15
+      ]
+    },
+    {
+      "translation": [
+        0,
+        0.9211488142609596,
+        -5.960464477539063e-8
+      ],
+      "scale": [
+        1.199999988079071,
+        1.199999988079071,
+        1.199999988079071
+      ],
+      "mesh": 0
+    },
+    {
+      "translation": [
+        0,
+        0.9211488142609596,
+        0
+      ],
+      "scale": [
+        1.3500001430511475,
+        1.3500001430511475,
+        1.3500001430511475
+      ],
+      "mesh": 2
+    },
+    {
+      "translation": [
+        0,
+        0.9211488142609596,
+        -5.960464477539063e-8
+      ],
+      "scale": [
+        1.3500000834465027,
+        1.3500000834465027,
+        1.3500000834465027
+      ],
+      "mesh": 5
+    }
+  ],
+  "scenes": [
+    {
+      "name": "main",
+      "nodes": [
+        3,
+        8,
+        12,
+        14,
+        16
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization",
+    "KHR_texture_transform"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
